@@ -1,15 +1,15 @@
 # UVSE Design Tokens
 
-**Package:** `@uvse/design-tokens` · **Repository:** `miannilisso/uvse-design-tokens` · **Status:** `0.1.0` internal foundation
+**Package:** `@uvse/design-tokens` · **Repository:** `unduguvero/uvse-design-tokens` · **Status:** `0.1.0` internal foundation
 
 Framework-neutral brand primitives and semantic themes for the Undugu Vero product family. The initial palette, mobile theme objects, typefaces and radii are migrated from `uvse-mobile/packages/design-tokens/src/` on `main` (retrieved 2026-10-28), preserving existing values. No changes to `uvse-mobile` or `uvse-web` are made by creating this repository.
 
 ## Quick start
 
 ```bash
-fnm use 24.22.1
+fnm use "$(cat .nvmrc)"
 corepack enable
-corepack pnpm install
+corepack pnpm install --frozen-lockfile
 corepack pnpm check
 ```
 

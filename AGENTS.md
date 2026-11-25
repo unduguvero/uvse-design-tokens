@@ -8,3 +8,9 @@
 - Do not modify other repositories or change package names without an explicit migration plan.
 - This is a token package, not a React component library; don't copy SurfaceKit components here.
 - Do not publish packages or convert repository visibility to public without explicit authorization.
+
+## Workspace execution
+
+- This independent checkout is under `/home/mianni/Projects/unduguvero`. Use `gh-unduguvero` for authenticated GitHub CLI operations and verify the `unduguvero` account; remotes use SSH identity `github-unduguvero`.
+- Pin JavaScript commands to Node.js 24.22.3 and pnpm 12.21.0 with `fnm exec --using=24.22.3 -- corepack pnpm ...`; do not change workstation-wide defaults.
+- Never reset or reseed reusable `uvse_e2e`; database inspection must be read-only. Keep package publication behind explicit authorization and leave `_local` untracked.
